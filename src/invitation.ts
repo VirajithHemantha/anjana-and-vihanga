@@ -42,7 +42,8 @@ export const INVITATION = {
  * Web app URL of the Google Apps Script in code.gs (Deploy → New deployment → Web app).
  * Paste the URL that ends in /exec here.
  */
-export const GOOGLE_SCRIPT_URL = "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
+export const GOOGLE_SCRIPT_URL =
+  "https://script.google.com/macros/s/AKfycbwgxLWAfFwzmG11cS6bzXSdiV2rrBHAI4Vca6NJX1Y1XtihlL7dwdkSNvSyBxZ3_3a12g/exec";
 
 const RESERVED_PATHS = new Set(["admin", "index.html"]);
 
